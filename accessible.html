@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bustang Trip Planner — Accessible</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    color: #1a1a2e;
+    background: #f7f6fb;
+  }
+  header {
+    background: #551D6F;
+    color: white;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+  }
+  header .logo { color: white; font-weight: 700; text-decoration: none; font-size: 18px; }
+  header nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+  }
+  header nav a:hover,
+  header nav a:focus-visible { text-decoration: underline; }
+  main { max-width: 900px; margin: 0 auto; padding: 24px; }
+  h2 { font-size: 20px; margin: 0 0 16px; }
+  .trip-form {
+    background: #ede6f3;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 24px;
+  }
+  .trip-form .fields {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  .trip-form select,
+  .trip-form input {
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid #99a0ab;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+  }
+  .pills { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 12px; }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    height: 38px;
+    padding: 0 12px;
+    background: white;
+    border: 1px solid #99a0ab;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #1a1a2e;
+    text-decoration: none;
+  }
+  a.pill { cursor: pointer; }
+  a.pill:hover { box-shadow: 0 2px 10px rgba(0,0,0,.18); }
+  a.pill:focus-visible {
+    outline: 3px solid #551D6F;
+    outline-offset: 2px;
+  }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+    overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="/">Bustang</a>
+  <nav>
+    <a href="/plan-my-trip">Plan My Trip</a>
+    <a href="https://ridebustang.com/alert">Alerts</a>
+  </nav>
+</header>
+
+<main>
+  <section class="trip-form">
+    <h2>Plan My Trip</h2>
+    <div class="fields">
+      <select><option selected>Alamosa</option></select>
+      <select><option selected>Bayfield</option></select>
+      <input placeholder="DD/MM/YYYY" />
+    </div>
+  </section>
+
+  <section>
+    <div class="pills">
+      <span class="pill">Alamosa</span>
+
+      <a class="pill" href="https://ridebustang.com/routes/alamosa-pueblo" target="_blank" rel="noopener noreferrer">
+        Alamosa &ndash; Pueblo<span class="sr-only"> &mdash; view schedule and fare information (opens in new tab)</span>
+      </a>
+
+      <span class="pill">Salida</span>
+
+      <a class="pill" href="https://ridebustang.com/routes/crested-butte-denver" target="_blank" rel="noopener noreferrer">
+        Crested Butte &ndash; Denver<span class="sr-only"> &mdash; view schedule and fare information (opens in new tab)</span>
+      </a>
+
+      <span class="pill">Denver Union Station</span>
+
+      <a class="pill" href="https://ridebustang.com/routes/west-line" target="_blank" rel="noopener noreferrer">
+        West Line (Grand Junction &ndash; Denver)<span class="sr-only"> &mdash; view schedule and fare information (opens in new tab)</span>
+      </a>
+
+      <span class="pill">Grand Junction &ndash; Downtown Transfer Facility</span>
+
+      <a class="pill" href="https://ridebustang.com/routes/durango-grand-junction" target="_blank" rel="noopener noreferrer">
+        Durango &ndash; Grand Junction<span class="sr-only"> &mdash; view schedule and fare information (opens in new tab)</span>
+      </a>
+
+      <span class="pill">Bayfield</span>
+    </div>
+    <p>Get information on schedules and fares by clicking on each route listed above in your planned trip.</p>
+  </section>
+</main>
+
+</body>
+</html>
